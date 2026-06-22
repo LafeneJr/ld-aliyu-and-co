@@ -50,15 +50,21 @@ export const Hero = () => {
             </motion.p>
             <motion.div
             variants={fadeInto}
-            className="mt-6 space-x-4">
-                <button
+            className="mt-6 flex flex-col sm:flex-row gap-3 sm:gap-4"
+            >
+            <button
                 onClick={() => setContactOpen(true)}
-                className="bg-neutral-500 text-white py-2 px-4 rounded-lg hover:bg-black transition">
-                    {Hero_Content.callToAction.primary}
-                </button>
-                <Link to="services" className="bg-neutral-500 text-white py-2 px-4 rounded-lg hover:bg-black transition">
-                    {Hero_Content.callToAction.secondary}
-                </Link>
+                className="w-full sm:w-auto bg-neutral-500 text-white py-2 px-4 rounded-lg hover:bg-black transition"
+            >
+                {Hero_Content.callToAction.primary}
+            </button>
+
+            <Link
+                to="services"
+                className="w-full sm:w-auto bg-neutral-500 text-white py-2 px-4 rounded-lg hover:bg-black transition text-center"
+            >
+                {Hero_Content.callToAction.secondary}
+            </Link>
             </motion.div>
 
             <motion.div
